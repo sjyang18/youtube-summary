@@ -1,0 +1,21 @@
+{
+  "name": "youtube-summary-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that fetches YouTube channel videos and transcripts for summarization by Claude",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "googleapis": "^144.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
